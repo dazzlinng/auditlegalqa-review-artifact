@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+reproduced/
+data/raw/
+data/processed/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.pdf

@@ -1,0 +1,74 @@
+{
+  "total": 80,
+  "keep_counts": {
+    "yes": 55,
+    "review": 25
+  },
+  "question_clear_counts": {
+    "yes": 80
+  },
+  "answer_correct_counts": {
+    "yes": 55,
+    "partial": 25
+  },
+  "by_type": {
+    "amount_qa": {
+      "total": 20,
+      "keep": {
+        "yes": 16,
+        "review": 4
+      },
+      "question_clear": {
+        "yes": 20
+      },
+      "answer_correct": {
+        "yes": 16,
+        "partial": 4
+      }
+    },
+    "conclusion_qa": {
+      "total": 20,
+      "keep": {
+        "review": 11,
+        "yes": 9
+      },
+      "question_clear": {
+        "yes": 20
+      },
+      "answer_correct": {
+        "partial": 11,
+        "yes": 9
+      }
+    },
+    "fact_qa": {
+      "total": 20,
+      "keep": {
+        "yes": 19,
+        "review": 1
+      },
+      "question_clear": {
+        "yes": 20
+      },
+      "answer_correct": {
+        "yes": 19,
+        "partial": 1
+      }
+    },
+    "law_grounding_qa": {
+      "total": 20,
+      "keep": {
+        "yes": 11,
+        "review": 9
+      },
+      "question_clear": {
+        "yes": 20
+      },
+      "answer_correct": {
+        "yes": 11,
+        "partial": 9
+      }
+    }
+  },
+  "reviewed_keep_file": "data/processed/test_samples_reviewed_keep_v3.jsonl",
+  "reviewed_keep_count": 55
+}

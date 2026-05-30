@@ -1,0 +1,435 @@
+{
+  "input": "experiments\\manual_eval_qwen3_32b_reviewed_keep_v3_rag_conservative.csv",
+  "overall": {
+    "n": 55,
+    "correctness": {
+      "n": 55,
+      "positive": 46,
+      "rate": 0.8364,
+      "missing": 0,
+      "na": 0
+    },
+    "groundedness": {
+      "n": 55,
+      "positive": 55,
+      "rate": 1.0,
+      "missing": 0,
+      "na": 0
+    },
+    "amount_accuracy": {
+      "n": 16,
+      "positive": 7,
+      "rate": 0.4375,
+      "missing": 0,
+      "na": 39
+    },
+    "citation_presence": {
+      "n": 55,
+      "positive": 32,
+      "rate": 0.5818,
+      "missing": 0,
+      "na": 0
+    },
+    "citation_source_validity": {
+      "n": 32,
+      "positive": 32,
+      "rate": 1.0,
+      "missing": 0,
+      "na": 23
+    },
+    "citation_applicability": {
+      "n": 32,
+      "positive": 15,
+      "rate": 0.4688,
+      "missing": 0,
+      "na": 23
+    },
+    "citation_accuracy": {
+      "n": 32,
+      "positive": 15,
+      "rate": 0.4688,
+      "missing": 0,
+      "na": 23
+    },
+    "citation_decision_quality": {
+      "n": 55,
+      "positive": 38,
+      "rate": 0.6909,
+      "missing": 0,
+      "na": 0
+    },
+    "over_citation_rate": {
+      "n": 55,
+      "positive": 7,
+      "rate": 0.1273
+    },
+    "citation_error_type_count": {
+      "over_citation": 7,
+      "no_direct_law_found": 23,
+      "blank": 15,
+      "temporal_mismatch": 1,
+      "overly_general": 4,
+      "jurisdiction_mismatch": 4,
+      "object_mismatch": 1
+    }
+  },
+  "by_method": {
+    "rag_conservative": {
+      "n": 55,
+      "correctness": {
+        "n": 55,
+        "positive": 46,
+        "rate": 0.8364,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 55,
+        "positive": 55,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 16,
+        "positive": 7,
+        "rate": 0.4375,
+        "missing": 0,
+        "na": 39
+      },
+      "citation_presence": {
+        "n": 55,
+        "positive": 32,
+        "rate": 0.5818,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 32,
+        "positive": 32,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 23
+      },
+      "citation_applicability": {
+        "n": 32,
+        "positive": 15,
+        "rate": 0.4688,
+        "missing": 0,
+        "na": 23
+      },
+      "citation_accuracy": {
+        "n": 32,
+        "positive": 15,
+        "rate": 0.4688,
+        "missing": 0,
+        "na": 23
+      },
+      "citation_decision_quality": {
+        "n": 55,
+        "positive": 38,
+        "rate": 0.6909,
+        "missing": 0,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 55,
+        "positive": 7,
+        "rate": 0.1273
+      },
+      "citation_error_type_count": {
+        "over_citation": 7,
+        "no_direct_law_found": 23,
+        "blank": 15,
+        "temporal_mismatch": 1,
+        "overly_general": 4,
+        "jurisdiction_mismatch": 4,
+        "object_mismatch": 1
+      }
+    }
+  },
+  "by_question_type": {
+    "amount_qa": {
+      "n": 16,
+      "correctness": {
+        "n": 16,
+        "positive": 7,
+        "rate": 0.4375,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 16,
+        "positive": 16,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 16,
+        "positive": 7,
+        "rate": 0.4375,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_presence": {
+        "n": 16,
+        "positive": 6,
+        "rate": 0.375,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 6,
+        "positive": 6,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 10
+      },
+      "citation_applicability": {
+        "n": 6,
+        "positive": 4,
+        "rate": 0.6667,
+        "missing": 0,
+        "na": 10
+      },
+      "citation_accuracy": {
+        "n": 6,
+        "positive": 4,
+        "rate": 0.6667,
+        "missing": 0,
+        "na": 10
+      },
+      "citation_decision_quality": {
+        "n": 16,
+        "positive": 14,
+        "rate": 0.875,
+        "missing": 0,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 16,
+        "positive": 1,
+        "rate": 0.0625
+      },
+      "citation_error_type_count": {
+        "no_direct_law_found": 10,
+        "over_citation": 1,
+        "blank": 4,
+        "jurisdiction_mismatch": 1
+      }
+    },
+    "conclusion_qa": {
+      "n": 9,
+      "correctness": {
+        "n": 9,
+        "positive": 9,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 9,
+        "positive": 9,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 0,
+        "na": 9
+      },
+      "citation_presence": {
+        "n": 9,
+        "positive": 5,
+        "rate": 0.5556,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 5,
+        "positive": 5,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 4
+      },
+      "citation_applicability": {
+        "n": 5,
+        "positive": 2,
+        "rate": 0.4,
+        "missing": 0,
+        "na": 4
+      },
+      "citation_accuracy": {
+        "n": 5,
+        "positive": 2,
+        "rate": 0.4,
+        "missing": 0,
+        "na": 4
+      },
+      "citation_decision_quality": {
+        "n": 9,
+        "positive": 6,
+        "rate": 0.6667,
+        "missing": 0,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 9,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 2,
+        "no_direct_law_found": 4,
+        "overly_general": 2,
+        "jurisdiction_mismatch": 1
+      }
+    },
+    "fact_qa": {
+      "n": 19,
+      "correctness": {
+        "n": 19,
+        "positive": 19,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 19,
+        "positive": 19,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 0,
+        "na": 19
+      },
+      "citation_presence": {
+        "n": 19,
+        "positive": 13,
+        "rate": 0.6842,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 13,
+        "positive": 13,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 6
+      },
+      "citation_applicability": {
+        "n": 13,
+        "positive": 3,
+        "rate": 0.2308,
+        "missing": 0,
+        "na": 6
+      },
+      "citation_accuracy": {
+        "n": 13,
+        "positive": 3,
+        "rate": 0.2308,
+        "missing": 0,
+        "na": 6
+      },
+      "citation_decision_quality": {
+        "n": 19,
+        "positive": 9,
+        "rate": 0.4737,
+        "missing": 0,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 19,
+        "positive": 6,
+        "rate": 0.3158
+      },
+      "citation_error_type_count": {
+        "over_citation": 6,
+        "no_direct_law_found": 6,
+        "blank": 3,
+        "temporal_mismatch": 1,
+        "overly_general": 2,
+        "jurisdiction_mismatch": 1
+      }
+    },
+    "law_grounding_qa": {
+      "n": 11,
+      "correctness": {
+        "n": 11,
+        "positive": 11,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 11,
+        "positive": 11,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 0,
+        "na": 11
+      },
+      "citation_presence": {
+        "n": 11,
+        "positive": 8,
+        "rate": 0.7273,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 8,
+        "positive": 8,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 3
+      },
+      "citation_applicability": {
+        "n": 8,
+        "positive": 6,
+        "rate": 0.75,
+        "missing": 0,
+        "na": 3
+      },
+      "citation_accuracy": {
+        "n": 8,
+        "positive": 6,
+        "rate": 0.75,
+        "missing": 0,
+        "na": 3
+      },
+      "citation_decision_quality": {
+        "n": 11,
+        "positive": 9,
+        "rate": 0.8182,
+        "missing": 0,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 11,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "no_direct_law_found": 3,
+        "object_mismatch": 1,
+        "blank": 6,
+        "jurisdiction_mismatch": 1
+      }
+    }
+  }
+}

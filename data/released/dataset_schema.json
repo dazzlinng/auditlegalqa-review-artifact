@@ -1,0 +1,19 @@
+{
+  "dataset_name": "AuditLegalQA",
+  "version": "0.1",
+  "sample_schema": {
+    "sample_id": "string",
+    "case_id": "string",
+    "case_title": "string",
+    "case_type": "string",
+    "case_text": "string",
+    "question_type": "fact_qa | amount_qa | conclusion_qa | law_grounding_qa",
+    "question": "string",
+    "gold_answer": "string",
+    "gold_law_ids": ["string"],
+    "amount_answer": "string",
+    "source": "string",
+    "split": "test_draft",
+    "review_status": "candidate_unreviewed | needs_manual_review | reviewed_keep | reviewed_drop"
+  }
+}

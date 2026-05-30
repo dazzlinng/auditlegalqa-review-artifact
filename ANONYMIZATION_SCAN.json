@@ -1,0 +1,47 @@
+{
+  "status": "no_findings",
+  "patterns_checked": [
+    {
+      "label": "windows_local_path",
+      "regex": "\\b[A-Za-z]:\\\\"
+    },
+    {
+      "label": "known_local_username",
+      "regex": "kokoband"
+    },
+    {
+      "label": "email",
+      "regex": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b"
+    },
+    {
+      "label": "orcid",
+      "regex": "\\b\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]\\b|orcid\\.org"
+    },
+    {
+      "label": "overleaf",
+      "regex": "Overleaf|overleaf\\.com"
+    },
+    {
+      "label": "zotero",
+      "regex": "Zotero"
+    },
+    {
+      "label": "github_user_url",
+      "regex": "github\\.com/[A-Za-z0-9_.-]+"
+    },
+    {
+      "label": "advisor_terms",
+      "regex": "导师|指导老师|supervisor|advisor"
+    },
+    {
+      "label": "author_affiliation_terms",
+      "regex": "作者单位|通信作者|通讯作者|affiliation|Affiliation"
+    },
+    {
+      "label": "funding_number_terms",
+      "regex": "基金号|项目编号|资助号|Grant No\\.?|grant number|NSFC|National Natural Science Foundation"
+    }
+  ],
+  "findings": [],
+  "note": "Review findings manually; public source text may contain non-author institution names."
+}

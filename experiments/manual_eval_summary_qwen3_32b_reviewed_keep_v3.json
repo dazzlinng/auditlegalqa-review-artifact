@@ -1,0 +1,543 @@
+{
+  "input": "experiments\\manual_eval_qwen3_32b_reviewed_keep_v3.csv",
+  "overall": {
+    "n": 165,
+    "correctness": {
+      "n": 165,
+      "positive": 120,
+      "rate": 0.7273,
+      "missing": 0,
+      "na": 0
+    },
+    "groundedness": {
+      "n": 165,
+      "positive": 155,
+      "rate": 0.9394,
+      "missing": 0,
+      "na": 0
+    },
+    "amount_accuracy": {
+      "n": 81,
+      "positive": 34,
+      "rate": 0.4198,
+      "missing": 0,
+      "na": 84
+    },
+    "citation_presence": {
+      "n": 0,
+      "positive": 0,
+      "rate": null,
+      "missing": 165,
+      "na": 0
+    },
+    "citation_source_validity": {
+      "n": 0,
+      "positive": 0,
+      "rate": null,
+      "missing": 165,
+      "na": 0
+    },
+    "citation_applicability": {
+      "n": 0,
+      "positive": 0,
+      "rate": null,
+      "missing": 165,
+      "na": 0
+    },
+    "citation_accuracy": {
+      "n": 100,
+      "positive": 12,
+      "rate": 0.12,
+      "missing": 0,
+      "na": 65
+    },
+    "citation_decision_quality": {
+      "n": 0,
+      "positive": 0,
+      "rate": null,
+      "missing": 165,
+      "na": 0
+    },
+    "over_citation_rate": {
+      "n": 165,
+      "positive": 0,
+      "rate": 0.0
+    },
+    "citation_error_type_count": {
+      "blank": 165
+    }
+  },
+  "by_method": {
+    "cot": {
+      "n": 55,
+      "correctness": {
+        "n": 55,
+        "positive": 41,
+        "rate": 0.7455,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 55,
+        "positive": 46,
+        "rate": 0.8364,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 27,
+        "positive": 11,
+        "rate": 0.4074,
+        "missing": 0,
+        "na": 28
+      },
+      "citation_presence": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_applicability": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_accuracy": {
+        "n": 47,
+        "positive": 0,
+        "rate": 0.0,
+        "missing": 0,
+        "na": 8
+      },
+      "citation_decision_quality": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 55,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 55
+      }
+    },
+    "direct": {
+      "n": 55,
+      "correctness": {
+        "n": 55,
+        "positive": 38,
+        "rate": 0.6909,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 55,
+        "positive": 55,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 27,
+        "positive": 12,
+        "rate": 0.4444,
+        "missing": 0,
+        "na": 28
+      },
+      "citation_presence": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_applicability": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_accuracy": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 0,
+        "na": 55
+      },
+      "citation_decision_quality": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 55,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 55
+      }
+    },
+    "rag": {
+      "n": 55,
+      "correctness": {
+        "n": 55,
+        "positive": 41,
+        "rate": 0.7455,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 55,
+        "positive": 54,
+        "rate": 0.9818,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 27,
+        "positive": 11,
+        "rate": 0.4074,
+        "missing": 0,
+        "na": 28
+      },
+      "citation_presence": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_applicability": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "citation_accuracy": {
+        "n": 53,
+        "positive": 12,
+        "rate": 0.2264,
+        "missing": 0,
+        "na": 2
+      },
+      "citation_decision_quality": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 55,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 55,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 55
+      }
+    }
+  },
+  "by_question_type": {
+    "amount_qa": {
+      "n": 48,
+      "correctness": {
+        "n": 48,
+        "positive": 10,
+        "rate": 0.2083,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 48,
+        "positive": 45,
+        "rate": 0.9375,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 48,
+        "positive": 7,
+        "rate": 0.1458,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_presence": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 48,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 48,
+        "na": 0
+      },
+      "citation_applicability": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 48,
+        "na": 0
+      },
+      "citation_accuracy": {
+        "n": 32,
+        "positive": 6,
+        "rate": 0.1875,
+        "missing": 0,
+        "na": 16
+      },
+      "citation_decision_quality": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 48,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 48,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 48
+      }
+    },
+    "conclusion_qa": {
+      "n": 27,
+      "correctness": {
+        "n": 27,
+        "positive": 23,
+        "rate": 0.8519,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 27,
+        "positive": 25,
+        "rate": 0.9259,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 0,
+        "na": 27
+      },
+      "citation_presence": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 27,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 27,
+        "na": 0
+      },
+      "citation_applicability": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 27,
+        "na": 0
+      },
+      "citation_accuracy": {
+        "n": 14,
+        "positive": 0,
+        "rate": 0.0,
+        "missing": 0,
+        "na": 13
+      },
+      "citation_decision_quality": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 27,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 27,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 27
+      }
+    },
+    "fact_qa": {
+      "n": 57,
+      "correctness": {
+        "n": 57,
+        "positive": 54,
+        "rate": 0.9474,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 57,
+        "positive": 52,
+        "rate": 0.9123,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 0,
+        "na": 57
+      },
+      "citation_presence": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 57,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 57,
+        "na": 0
+      },
+      "citation_applicability": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 57,
+        "na": 0
+      },
+      "citation_accuracy": {
+        "n": 38,
+        "positive": 6,
+        "rate": 0.1579,
+        "missing": 0,
+        "na": 19
+      },
+      "citation_decision_quality": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 57,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 57,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 57
+      }
+    },
+    "law_grounding_qa": {
+      "n": 33,
+      "correctness": {
+        "n": 33,
+        "positive": 33,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "groundedness": {
+        "n": 33,
+        "positive": 33,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_accuracy": {
+        "n": 33,
+        "positive": 27,
+        "rate": 0.8182,
+        "missing": 0,
+        "na": 0
+      },
+      "citation_presence": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 33,
+        "na": 0
+      },
+      "citation_source_validity": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 33,
+        "na": 0
+      },
+      "citation_applicability": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 33,
+        "na": 0
+      },
+      "citation_accuracy": {
+        "n": 16,
+        "positive": 0,
+        "rate": 0.0,
+        "missing": 0,
+        "na": 17
+      },
+      "citation_decision_quality": {
+        "n": 0,
+        "positive": 0,
+        "rate": null,
+        "missing": 33,
+        "na": 0
+      },
+      "over_citation_rate": {
+        "n": 33,
+        "positive": 0,
+        "rate": 0.0
+      },
+      "citation_error_type_count": {
+        "blank": 33
+      }
+    }
+  }
+}

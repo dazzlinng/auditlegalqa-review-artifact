@@ -1,0 +1,128 @@
+{
+  "input": "experiments\\manual_eval_amount_focused_qwen3_32b_v3.csv",
+  "overall": {
+    "n": 16,
+    "revised_correctness": {
+      "n": 16,
+      "positive": 8,
+      "rate": 0.5,
+      "missing": 0,
+      "na": 0
+    },
+    "amount_revised_accuracy": {
+      "n": 16,
+      "positive": 8,
+      "rate": 0.5,
+      "missing": 0,
+      "na": 0
+    },
+    "amount_core_correct": {
+      "n": 16,
+      "positive": 8,
+      "rate": 0.5,
+      "missing": 0,
+      "na": 0
+    },
+    "amount_flow_correct": {
+      "n": 16,
+      "positive": 15,
+      "rate": 0.9375,
+      "missing": 0,
+      "na": 0
+    },
+    "revised_groundedness": {
+      "n": 16,
+      "positive": 16,
+      "rate": 1.0,
+      "missing": 0,
+      "na": 0
+    },
+    "revised_hallucination": {
+      "n": 16,
+      "positive": 1,
+      "rate": 0.0625,
+      "missing": 0,
+      "na": 0
+    },
+    "amount_secondary_covered_count": {
+      "none": 3,
+      "partial": 3,
+      "mostly": 6,
+      "full": 4
+    }
+  },
+  "by_method": {
+    "amount_focused": {
+      "n": 16,
+      "revised_correctness": {
+        "n": 16,
+        "positive": 8,
+        "rate": 0.5,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_revised_accuracy": {
+        "n": 16,
+        "positive": 8,
+        "rate": 0.5,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_core_correct": {
+        "n": 16,
+        "positive": 8,
+        "rate": 0.5,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_flow_correct": {
+        "n": 16,
+        "positive": 15,
+        "rate": 0.9375,
+        "missing": 0,
+        "na": 0
+      },
+      "revised_groundedness": {
+        "n": 16,
+        "positive": 16,
+        "rate": 1.0,
+        "missing": 0,
+        "na": 0
+      },
+      "revised_hallucination": {
+        "n": 16,
+        "positive": 1,
+        "rate": 0.0625,
+        "missing": 0,
+        "na": 0
+      },
+      "amount_secondary_covered_count": {
+        "none": 3,
+        "partial": 3,
+        "mostly": 6,
+        "full": 4
+      }
+    }
+  },
+  "comparison_baselines": {
+    "direct_amount_revised": {
+      "correct": 6,
+      "total": 16,
+      "rate": 0.375
+    },
+    "cot_amount_revised": {
+      "correct": 7,
+      "total": 16,
+      "rate": 0.4375
+    },
+    "rag_amount_revised": {
+      "correct": 5,
+      "total": 16,
+      "rate": 0.3125
+    }
+  },
+  "paper_decision_threshold": {
+    "minimum_correct_for_prompt_ablation": 9,
+    "total": 16
+  }
+}
